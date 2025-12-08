@@ -1,0 +1,6 @@
+Zetas: Linear
+Base: O
+0.01
+0.02
+0.03
+0.04
